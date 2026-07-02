@@ -4,7 +4,7 @@ import bg from "../assets/bg.jpeg";
 import { FaTelegramPlane } from "react-icons/fa";
 
 export default function LandingPage() {
-  const telegramLink = "https://t.me/YOUR_CHANNEL";
+  const telegramLink = "https://t.me/Radhexchangeindia";
 
   const [time, setTime] = useState(52);
 
